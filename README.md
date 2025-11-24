@@ -69,11 +69,11 @@ healthcare-management-system/
 - View communication history
 
 ## Team Members
-- Your Name (Roll No: XXXX)
+- Shikhar Raj (24SCSE1180725)
 ## Team Members
-- Your Name (Roll No: XXXX)
+- Tanishq Chauhan (24SCSE1180658)
 ## Team Members
-- Your Name (Roll No: XXXX)
+- Paritosh Kumar (24scse1330050)
 
 
 ## Deadline
